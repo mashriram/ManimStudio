@@ -1,0 +1,2 @@
+# This file is used internally by FFMPEG.
+file 'file:/home/mukundan/Videos/youtube/ManimStudio/backend/media/a6ed0914/slide_0/videos/renderer/480p15/partial_movie_files/UniversalScene/2459437030_1754310298_1375730452.mp4'
